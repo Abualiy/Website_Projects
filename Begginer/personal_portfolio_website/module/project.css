@@ -1,0 +1,146 @@
+.projects-section {
+  background-color: var(--bg);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.header h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.header .keyword {
+  color: #8b5cf6;
+}
+
+.header p {
+  color: var(--sec-text);
+  font-size: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 3rem;
+}
+
+.project-card {
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--badge);
+  transition: box-shadow 0.3s;
+  color: var(--text);
+}
+
+.project-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.project-image {
+  position: relative;
+  height: 30vh;
+  overflow: hidden;
+}
+
+.project-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.4s;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.1);
+}
+
+.project-type,
+.project-index {
+  position: absolute;
+  top: 10px;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+  background: var(--badge);
+  color: var(--text);
+}
+
+.project-type {
+  right: 10px;
+}
+
+.project-index {
+  left: 10px;
+}
+
+.project-content {
+  padding: 2rem 1rem;
+}
+
+.project-content h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.project-content p {
+  font-size: 14px;
+  color: var(--sec-text);
+  margin-bottom: 12px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.tag {
+  border: 1px solid #ccc;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: var(--text);
+  background: var(--badge);
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.projects-section .btn {
+  flex: 1;
+  padding: 8px;
+  text-align: center;
+  font-size: 12px;
+  text-decoration: none;
+  border-radius: 6px;
+  border: 1px solid #111;
+  transition: 0.3s;
+}
+
+.btn.code {
+  color: var(--text);
+}
+
+.btn.code:hover {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.btn.demo {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.btn.demo:hover {
+  background: var(--bg);
+}

@@ -1,0 +1,151 @@
+.about-section {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.about-container {
+  padding: 0;
+}
+
+.about-grid {
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .about-container {
+    padding: 0 4rem;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Image section */
+.about-image {
+  position: relative;
+}
+
+.image-wrapper {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 1rem;
+  background-color: var(--bg);
+  border: 2px solid #3e3e44;
+  transform: rotate(2deg);
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.code-comment {
+  position: absolute;
+  top: -1rem;
+  left: 1rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: monospace;
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border: 1px solid var(--badge);
+  border-radius: 5px;
+}
+
+/* Content section */
+.about-content {
+  font-family: monospace;
+}
+
+.about-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  background: var(--badge);
+  border-radius: 999px;
+  border: 1px solid var(--badge);
+  margin-bottom: 1rem;
+}
+
+.about-badge span {
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+h2 {
+  font-size: 2.25rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  h2 {
+    font-size: 3rem;
+  }
+}
+
+.brace {
+  color: #8b5cf6;
+}
+
+.comment {
+  font-size: 0.875rem;
+  color: var(--sec-text);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.comment .purple {
+  color: #8b5cf6;
+}
+
+.text {
+  font-size: 0.875rem;
+  color: var(--sec-text);
+  margin-bottom: 2rem;
+}
+
+/* Highlights */
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.highlight {
+  background: var(--badge);
+  border: 1px solid #e4e4e7;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  transition: 0.3s;
+}
+
+.highlight:hover {
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.highlight i {
+  color: #18181b;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.highlight h3 {
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.highlight p {
+  font-size: 0.75rem;
+  color: var(--sec-text);
+}
+
+.closing-brace {
+  margin-top: 1.5rem;
+  font-size: 2.5rem;
+  color: #8b5cf6;
+}

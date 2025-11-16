@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+html {
+    scroll-behavior: smooth;
+
+}
+
+:root {
+    --bg: #ffffff;
+    --bg2: #cecece;
+    --bgscroll: rgba(255, 255, 255, 0.507);
+    --text: #1e1e1e;
+    --sec-text: #424242;
+    --accent: #0f0f0f;
+    --hero-bg-1: #fafafa;
+    --hero-bg-2: #ffffff;
+    --hero-bg-3: #f5f5f5;
+    --badge: #acacac;
+}
+
+[data-theme="dark"] {
+    --bg: #0f0f0f;
+    --bg2:rgb(29, 29, 29);
+    --bgscroll: rgba(0, 0, 0, 0.705);
+    --text: #f5f5f5;
+    --sec-text: #c3c3ca;
+    --accent: #ffffff;
+     --hero-bg-1: #0a0a0a;
+    --hero-bg-2: #000000;
+    --hero-bg-3: #050505;
+    --badge: #2e2e2e;
+
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    scroll-behavior: smooth;
+}
+
+section {
+    padding: 3rem 1rem;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tagline {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    padding: 0.5rem 1rem;
+    background: var(--badge);
+    border: 1px solid #525252;
+    border-radius: 9999px;
+    margin-bottom: 1rem;
+}
+
+.purple {
+  color: #a855f7;
+}
+

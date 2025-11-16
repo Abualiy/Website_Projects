@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./images/dev.png" type="image/x-icon">
+  <title>John Deo</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="./script.js" defer></script>
+
+  <!-- js script for icon -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar">
+    <div class="container">
+      <a href="#home" class="logo" onclick="scrollToSection(event, '#home')">
+        &lt;Dev /&gt;
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#home" onclick="scrollToSection(event, '#home')">Home</a>
+        <a href="#about" onclick="scrollToSection(event, '#about')">About</a>
+        <a href="#skills" onclick="scrollToSection(event, '#skills')">Skills</a>
+        <a href="#projects" onclick="scrollToSection(event, '#projects')">Projects</a>
+        <a href="#experience" onclick="scrollToSection(event, '#experience')">Experience</a>
+        <a href="#contact" onclick="scrollToSection(event, '#contact')">Contact</a>
+        <button id="theme-toggle" class="theme-btn"></button>
+        <button class="contact-btn" onclick="scrollToSection(event, '#contact')">
+          Get in Touch
+        </button>
+      </div>
+
+      <div class="mobile-menu">
+        <button id="mobile-theme" class="theme-btn">🌙</button>
+        <input type="checkbox" id="checkbox" class="menu-btn" />
+        <label for="checkbox" class="toggle">
+          <div class="bars" id="bar1"></div>
+          <div class="bars" id="bar2"></div>
+          <div class="bars" id="bar3"></div>
+        </label>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav">
+      <a href="#home" onclick="scrollToSection(event, '#home')">Home</a>
+      <a href="#about" onclick="scrollToSection(event, '#about')">About</a>
+      <a href="#skills" onclick="scrollToSection(event, '#skills')">Skills</a>
+      <a href="#projects" onclick="scrollToSection(event, '#projects')">Projects</a>
+      <a href="#experience" onclick="scrollToSection(event, '#experience')">Experience</a>
+      <a href="#contact" onclick="scrollToSection(event, '#contact')">Contact</a>
+      <button class="contact-btn" onclick="scrollToSection(event, '#contact')">
+        Get in Touch
+      </button>
+    </div>
+  </nav>
+
+  <!-- Dummy sections for scrolling -->
+  <!-- Hero section -->
+  <section id="hero" class="hero-section">
+    <!-- Background -->
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="blob-container">
+        <div class="blob blue"></div>
+        <div class="blob purple delay-2"></div>
+        <div class="blob pink delay-4"></div>
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div class="hero-container">
+      <div class="hero-flex">
+
+        <!-- Profile -->
+        <div class="profile">
+          <div class="profile-wrapper">
+            <img src="./images/dev.png" alt="Developer Profile">
+
+          </div>
+          <div class="code-tag">{ developer }</div>
+        </div>
+
+        <!-- Text Section -->
+        <div class="hero-text">
+          <div class="tagline">
+            <div class="dot"></div>
+            <span>available_for_projects = true;</span>
+          </div>
+
+          <h1>
+            <span class="purple-keyword">const</span> developer = {<br>
+            <span class="indent">role:</span> <span class="gradient-text">"Full Stack"</span><br>
+            };
+          </h1>
+
+          <p class="description">
+            // Crafting beautiful digital experiences<br>
+            // for web and mobile platforms
+          </p>
+
+          <div class="cta-buttons">
+            <button id="projectsBtn" class="btn primary">
+              viewProjects()
+              <i data-lucide="arrow-right"></i>
+            </button>
+            <button id="contactBtn" class="btn outline">
+              contactMe()
+            </button>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com" target="_blank" class="social-btn">
+              <i data-lucide="github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="social-btn">
+              <i data-lucide="linkedin"></i>
+            </a>
+            <a href="mailto:hello@developer.com" class="social-btn">
+              <i data-lucide="mail"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About section -->
+  <section id="about" class="about-section">
+    <div class="about-container">
+      <div class="about-grid">
+        <!-- Image -->
+        <div class="about-image">
+          <div class="image-wrapper">
+            <img src="./images/workspace.png" alt="Developer workspace" />
+          </div>
+          <div class="code-comment">// workspace</div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content">
+          <div class="tagline">
+            <span>&lt;AboutMe /&gt;</span>
+          </div>
+
+          <h2>
+            Passionate Developer <span class="brace">{</span>
+          </h2>
+
+          <p class="comment">
+            <span class="purple">/*</span> With over 5 years of experience in web and
+            mobile development, I've had the privilege of working with startups
+            and established companies to bring their digital visions to life.
+            <span class="purple">*/</span>
+          </p>
+
+          <p class="text">
+            I specialize in creating seamless user experiences using modern
+            technologies like React, React Native, TypeScript, and Node.js.
+          </p>
+
+          <!-- Highlights -->
+          <div class="highlights">
+            <div class="highlight">
+              <i data-lucide="code-2"></i>
+              <h3>Web Development</h3>
+              <p>Building responsive and performant web applications</p>
+            </div>
+            <div class="highlight">
+              <i data-lucide="smartphone"></i>
+              <h3>Mobile Apps</h3>
+              <p>Creating native and cross-platform mobile experiences</p>
+            </div>
+            <div class="highlight">
+              <i data-lucide="palette"></i>
+              <h3>UI/UX Design</h3>
+              <p>Designing intuitive and visually appealing interfaces</p>
+            </div>
+            <div class="highlight">
+              <i data-lucide="zap"></i>
+              <h3>Performance</h3>
+              <p>Optimizing for speed and efficiency</p>
+            </div>
+          </div>
+
+          <div class="closing-brace">}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- skill section -->
+  <section id="skills" class="skill-section">
+    <div class="container">
+      <div class="tagline">// Skills & Technologies</div>
+      <h2><span style="color: var(--accent)">const</span> skills = [...]</h2>
+      <p>// A comprehensive toolkit for building modern applications</p>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="web">web</button>
+        <button class="tab-btn" data-tab="mobile">mobile</button>
+        <button class="tab-btn" data-tab="tools">tools</button>
+      </div>
+
+      <div id="web" class="tab-content active">
+        <h3><span style="color: var(--accent)">/*</span> Web Development Technologies <span
+            style="color: var(--accent)">*/</span></h3>
+        <div class="skills" id="webSkills"></div>
+      </div>
+
+      <div id="mobile" class="tab-content">
+        <h3><span style="color: var(--accent)">/*</span> Mobile Development Technologies <span
+            style="color: var(--accent)">*/</span></h3>
+        <div class="skills" id="mobileSkills"></div>
+      </div>
+
+      <div id="tools" class="tab-content">
+        <h3><span style="color: var(--accent)">/*</span> Tools & Other Technologies <span
+            style="color: var(--accent)">*/</span></h3>
+        <div class="skills" id="toolsSkills"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- project section -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <div class="header">
+        <div class="tagline">&lt;Portfolio /&gt;</div>
+        <h2><span class="keyword">const</span> projects = [...]</h2>
+        <p>// Recent web and mobile applications</p>
+      </div>
+
+      <div id="projects-grid" class="grid"></div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience-section">
+    <div class="container">
+      <div class="header">
+        <div class="tagline">// Journey</div>
+        <h2>experience<span class="purple">.</span>timeline()</h2>
+        <p>// Professional journey and education</p>
+      </div>
+
+      <div class="timeline">
+        <!-- JS will insert items here -->
+        <div id="timeline-items"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="tag">// Get in Touch</div>
+        <h2>contact<span class="purple">.</span>send()</h2>
+        <p>// Let's create something amazing together</p>
+      </div>
+
+      <div class="grid">
+
+        <!-- Contact Info -->
+        <div class="info-column">
+
+          <div class="card">
+            <h3><span class="purple">/* </span>Contact Info<span class="purple"> */</span></h3>
+
+            <div class="info-item">
+              <i data-lucide="mail"></i>
+              <div>
+                <p class="label">Email</p>
+                <a href="mailto:hello@developer.com">hello@developer.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i data-lucide="phone"></i>
+              <div>
+                <p class="label">Phone</p>
+                <a href="tel:+15551234567">+1 (555) 123-4567</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i data-lucide="map"></i>
+              <div>
+                <p class="label">Location</p>
+                <p>San Francisco, CA</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="status-card">
+            <h3>status: "available"</h3>
+            <p>// Currently available for freelance work and full-time positions</p>
+          </div>
+
+        </div>
+
+        <!-- Contact Form -->
+        <div class="form-column">
+          <form class="card">
+
+            <div class="two-grid">
+              <div>
+                <label for="name">name:</label>
+                <input type="text" id="name" placeholder="John Doe" required />
+              </div>
+
+              <div>
+                <label for="email">email:</label>
+                <input type="email" id="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+
+            <div>
+              <label for="subject">subject:</label>
+              <input type="text" id="subject" placeholder="Project Inquiry" required />
+            </div>
+
+            <div>
+              <label for="message">message:</label>
+              <textarea id="message" placeholder="Tell me about your project..." rows="6" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              sendMessage() →
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <h3 class="brand purple">&lt;Dev /&gt;</h3>
+          <p class="subtext">
+            // Building beautiful experiences <br>
+            // with passion and precision
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h4 class="title">quickLinks[]</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Socials -->
+        <div class="footer-socials">
+          <h4 class="title">connect()</h4>
+          <div class="social-icons">
+            <a href="https://github.com" target="_blank">
+              <i data-lucide="github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank">
+              <i data-lucide="linkedin"></i>
+            </a>
+            <a href="mailto:hello@developer.com">
+              <i data-lucide="mail"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="text">© 2025 Developer Portfolio</p>
+        <p class="text">Made with ❤️ using HTML, CSS, & JS</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>

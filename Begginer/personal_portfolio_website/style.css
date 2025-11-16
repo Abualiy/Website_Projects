@@ -1,0 +1,26 @@
+/* root css */
+@import url('./module/root.css');
+
+/* header css */
+@import url('./module/header.css');
+
+/* hero css */
+@import url('./module/hero.css');
+
+/* about css */
+@import url('./module/about.css');
+
+/* skills css */
+@import url('./module/skills.css');
+
+/* projects css */
+@import url('./module/project.css');
+
+/* experience css */
+@import url('./module/experience.css');
+
+/* contact css */
+@import url('./module/contact.css');
+
+/* footer css */
+@import url('./module/footer.css');

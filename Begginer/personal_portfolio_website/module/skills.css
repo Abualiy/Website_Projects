@@ -1,0 +1,80 @@
+.skill-section {
+    background: var(--bg2);
+    font-family: monospace;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid #525252;
+    background: var(--accent);
+    border-radius: 1rem;
+    margin-top: 2rem;
+    overflow: hidden;
+}
+
+
+.tab-btn {
+    padding: 1rem;
+    cursor: pointer;
+    background: var(--bg);
+    color: var(--text);
+    border: none;
+    border-right: 1px solid var(--border-light);
+    font-family: monospace;
+    transition: background 0.3s;
+}
+
+.tab-btn:last-child {
+    border-right: none;
+}
+
+
+.tab-btn.active {
+    background: var(--bgscroll);
+    color: var(--accent);
+}
+
+.tab-content {
+    display: none;
+    text-align: left;
+    background: var(--badge);
+    border: 1px solid var(--border-light);
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-top: 1rem;
+}
+
+.tab-content.active {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-light);
+    border-radius: 9999px;
+    cursor: default;
+    transition: all 0.2s;
+}
+
+
+.badge:hover {
+    background: var(--text-light);
+    color: white;
+}
