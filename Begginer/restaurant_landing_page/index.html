@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LA MAISON - Fine Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons Script -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Hero section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1643101570532-88c8ecc07c1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmaW5lJTIwZGluaW5nJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDF8fHx8MTc2MzMzNjUyNXww&ixlib=rb-4.1.0&q=80&w=1080"
+                alt="Fine dining restaurant interior" />
+            <div class="overlay"> </div>
+            <div class="gradient-line"></div>
+        </div>
+
+        <div class="nav">
+            <div class="container">
+                <div class="logo-content">
+                    <div style="position: relative;">
+                        <div class="logo">
+                            <span>LM</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="logo-title">LA MAISON</div>
+                        <div class="tag-line">FINE DINING</div>
+                    </div>
+                </div>
+                <div class="nav-links">
+                    <a href="#about" class="nav-link">ABOUT<span class="nav-link-underline"></span></a>
+                    <a href="#menu" class="nav-link">MENU<span class="nav-link-underline"></span></a>
+                    <a href="#gallery" class="nav-link">GALLERY<span class="nav-link-underline"></span></a>
+                    <a href="#reservation" class="nav-link">RESERVATIONS<span class="nav-link-underline"></span></a>
+                    <a href="#contact" class="nav-link">CONTACT<span class="nav-link-underline"></span></a>
+                </div>
+                <button onclick="scrollToReservation()" class="button-reserve">RESERVE TABLE</button>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="container">
+                <div class="tag-line">
+                    <div class="line-l"></div>
+                    <div class="text">ESTABLISHED 1985</div>
+                    <div class="line-r"></div>
+                </div>
+
+                <h1>A Symphony of<br /><span>Culinary Excellence</span></h1>
+
+                <p>
+                    Where time-honored French traditions meet modern culinary artistry.
+                    Experience an unforgettable journey through flavors, crafted with passion by our Michelin-starred chefs.
+                </p>
+
+                <div class="button-group">
+                    <button onclick="scrollToReservation()" class="premium">BOOK YOUR EXPERIENCE</button>
+                    <button onclick="scrollToMenu()" class="second">EXPLORE MENU</button>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">40+</div>
+                        <div class="stat-label">Years Excellence</div>
+                    </div>
+                    <div class="stat-item bordered">
+                        <div class="stat-number">★★</div>
+                        <div class="stat-label">Michelin Stars</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50K+</div>
+                        <div class="stat-label">Happy Guests</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="about-section">
+        <div class="background-pattern-container">
+            <div class="background-pattern"></div>
+        </div>
+
+        <div class="main-container">
+            <div class="content-grid">
+                <!-- Image Side -->
+                <div class="image-side group">
+                    <div class="image-glow"></div>
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1698653223689-24b0bfd5150b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyZXN0YXVyYW50JTIwY2hlZiUyMGNvb2tpbmd8ZW58MXx8fHwxNzYzMzc0Nzc2fDA&ixlib=rb-4.1.0&q=80&w=1080"
+                            alt="Chef preparing dishes" class="chef-image" />
+                        <div class="image-overlay"></div>
+                    </div>
+
+                    <div class="floating-badge">
+                        <div class="badge-content">
+                            <i class="icon-sparkles">✨</i>
+                            <div class="badge-text-since">SINCE</div>
+                            <div class="badge-text-year">1985</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Side -->
+                <div class="content-side">
+                    <div>
+                        <div class="section-indicator">
+                            <div class="indicator-line"></div>
+                            <span class="indicator-text">OUR STORY</span>
+                        </div>
+                        <h2 class="main-heading">Where Tradition Meets<br /><span class="gradient-text-clip">Culinary Innovation</span></h2>
+                        <div class="main-text-block">
+                            <p>For nearly four decades, <span class="highlight-text">La Maison</span> has been the epitome of fine dining excellence, bringing together the finest ingredients, time-honored techniques, and innovative culinary artistry that transcends expectations.</p>
+                            <p>Led by our acclaimed <span class="highlight-text">Chef Antoine Dubois</span>, a two-time Michelin star recipient, our kitchen team creates memorable dining experiences that celebrate the rich heritage of French cuisine while embracing contemporary culinary evolution.</p>
+                        </div>
+                    </div>
+
+                    <div class="features-grid">
+                        <div class="feature-item group">
+                            <div class="feature-icon-wrapper">
+                                <i data-lucide="award" class="icon-award"></i>
+                            </div>
+                            <div>
+                                <h3 class="feature-heading">Award-Winning Excellence</h3>
+                                <p class="feature-text">Recognized with prestigious Michelin stars and international culinary accolades for our unwavering commitment to perfection.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item group">
+                            <div class="feature-icon-wrapper">
+                                <i data-lucide="heart" class="icon-heart"></i>
+                            </div>
+                            <div>
+                                <h3 class="feature-heading">Locally Sourced Artistry</h3>
+                                <p class="feature-text">We partner with local farmers and artisans to source the finest seasonal ingredients, supporting our community and ensuring peak freshness.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item group">
+                            <div class="feature-icon-wrapper">
+                                <i data-lucide="clock" class="icon-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="feature-heading">Timeless Elegance</h3>
+                                <p class="feature-text">An atmosphere of sophistication and warmth where every detail is curated to create unforgettable moments and lasting memories.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section dark-bg">
+        <div class="main-container">
+            <div class="section-indicator centered">
+                <div class="indicator-line"></div>
+                <span class="indicator-text">LE MENU</span>
+                <div class="indicator-line reversed"></div>
+            </div>
+            <h2 class="main-heading text-center light-text">Discover Our Seasonal Masterpieces</h2>
+            
+            <div class="menu-tabs">
+                <button class="tab-btn active" onclick="switchMenu('starters')">Starters</button>
+                <button class="tab-btn" onclick="switchMenu('mains')">Mains</button>
+                <button class="tab-btn" onclick="switchMenu('desserts')">Desserts</button>
+            </div>
+
+            <div id="starters" class="menu-grid active">
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Foie Gras Torchon</h3>
+                        <span class="price">$38</span>
+                    </div>
+                    <p>Sauternes gelée, preserved mission figs, toasted artisanal brioche.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Hokkaido Scallop Crudo</h3>
+                        <span class="price">$34</span>
+                    </div>
+                    <p>Blood orange dressing, pickled heirloom radishes, finger lime caviar.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Wild Mushroom Velouté</h3>
+                        <span class="price">$28</span>
+                    </div>
+                    <p>Black winter truffle foam, porcini crisp, chive-infused olive oil.</p>
+                </div>
+            </div>
+
+            <div id="mains" class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>A5 Wagyu Beef Tenderloin</h3>
+                        <span class="price">$95</span>
+                    </div>
+                    <p>Pommes purée, bone marrow reduction, charred baby banons, chanterelles.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Brittany Blue Lobster</h3>
+                        <span class="price">$88</span>
+                    </div>
+                    <p>Coral emulsion, saffron-infused braised fennel, sea beans.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Roasted Duck Breast</h3>
+                        <span class="price">$64</span>
+                    </div>
+                    <p>Spiced honey glaze, parsnip cream, sour cherry gastrique.</p>
+                </div>
+            </div>
+
+            <div id="desserts" class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Grand Marnier Soufflé</h3>
+                        <span class="price">$24</span>
+                    </div>
+                    <p>Madagascar vanilla bean crème anglaise, candied orange peel.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Dark Chocolate Sphere</h3>
+                        <span class="price">$26</span>
+                    </div>
+                    <p>Hot espresso ganache pour-over, salted caramel core, gold leaf.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="main-container">
+            <div class="section-indicator centered">
+                <div class="indicator-line"></div>
+                <span class="indicator-text">VISUAL JOURNEY</span>
+                <div class="indicator-line reversed"></div>
+            </div>
+            <h2 class="main-heading text-center">Glimpses of La Maison</h2>
+            
+            <div class="bento-gallery">
+                <div class="gallery-item item-large">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800" alt="Plated steak dinner">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600" alt="Signature cocktail dessert">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600" alt="Pouring white wine">
+                </div>
+                <div class="gallery-item item-wide">
+                    <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800" alt="Chef styling plate">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section id="testimonial" class="testimonial-section dark-bg">
+        <div class="main-container">
+            <div class="testimonial-slider">
+                <i data-lucide="quote" class="quote-icon"></i>
+                <p class="testimonial-quote">"An absolute masterpiece of tastes and sensory presentation. The Wagyu beef tenderloin melted like butter, and the service was unparalleled."</p>
+                <span class="testimonial-author">— The New York Chronicle</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation-section">
+        <div class="main-container compact">
+            <div class="section-indicator centered">
+                <div class="indicator-line"></div>
+                <span class="indicator-text">RESERVATIONS</span>
+                <div class="indicator-line reversed"></div>
+            </div>
+            <h2 class="main-heading text-center">Secure Your Table</h2>
+            
+            <form class="reservation-form" onsubmit="event.preventDefault(); alert('Reservation submitted securely!');">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+                <div class="form-row columns-three">
+                    <div class="form-group">
+                        <label>Guests</label>
+                        <select required>
+                            <option>2 People</option>
+                            <option>4 People</option>
+                            <option>6 People</option>
+                            <option>Private Hall (10+)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Time Block</label>
+                        <select required>
+                            <option>6:00 PM</option>
+                            <option>7:30 PM</option>
+                            <option>9:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">CONFIRM BOOKING</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section dark-bg">
+        <div class="main-container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-indicator">
+                        <div class="indicator-line"></div>
+                        <span class="indicator-text">SAY HELLO</span>
+                    </div>
+                    <h2 class="main-heading light-text">Hours & Location</h2>
+                    <p class="contact-desc">Planning your visit or hosting an exclusive gathering? Connect directly with our concierge desk.</p>
+                    
+                    <div class="info-block">
+                        <div class="info-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>75008 Rue du Faubourg Saint-Honoré, Paris</span>
+                        </div>
+                        <div class="info-item">
+                            <i data-lucide="phone"></i>
+                            <span>+33 1 42 68 53 00</span>
+                        </div>
+                        <div class="info-item">
+                            <i data-lucide="mail"></i>
+                            <span>concierge@lamaison.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hours-card">
+                    <h3>Opening Times</h3>
+                    <div class="hours-row">
+                        <span>Tuesday — Friday</span>
+                        <span>18:00 – 23:30</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>Saturday & Sunday</span>
+                        <span>12:00 – 15:00 <br> 18:00 – 00:00</span>
+                    </div>
+                    <div class="hours-row closed">
+                        <span>Monday</span>
+                        <span>Closed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2026 LA MAISON. All Rights Reserved. Crafted with Passion.</p>
+    </footer>
+
+    <script>
+        // Init Lucide Icons
+        lucide.createIcons();
+
+        // Menu Tab Switcher Function
+        function switchMenu(categoryId) {
+            document.querySelectorAll('.menu-grid').forEach(grid => grid.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            
+            document.getElementById(categoryId).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        // Smooth Scroll Animations
+        function scrollToReservation() {
+            document.getElementById('reservation').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function scrollToMenu() {
+            document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/style.css">
+    <title>Akrem M | Full-Stack Developer</title>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="./assets/script.js" defer></script>
+</head>
+
+<body>
+    <!-- Background Pattern -->
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">AK<span>.dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i data-lucide="menu">menu</i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <p class="subtitle">Hi, my name is</p>
+                <h1 class="title">Akrem M.</h1>
+                <h2 class="dynamic-text">I Build <span id="typing-text">Things for the Web</span></h2>
+                <p class="description">A passionate Full-Stack Developer crafting high-performance, responsive web
+                    applications with clean architecture and modern user experiences.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About % Skill Section -->
+        <section id="about" class="about-section">
+            <h2 class="section-title">About & Skills</h2>
+            <div class="about-grid">
+                <div class="about-card biography">
+                    <h3>Who I Am</h3>
+                    <p>I'm a passionate Full-Stack Developer with experience in building scalable web applications. I
+                        specialize in JavaScript, Python, and modern frameworks.</p>
+                </div>
+                <div class="about-card tech-stack">
+                    <h3>Technical Skills</h3>
+                    <div class="skill-tags">
+                        <span class="tag">React / Next.js</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Restful APIs</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Tailwind CSS</span>
+                        <span class="tag">Git & GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-bento">
+                <!-- Project1 (Large Card) -->
+                <div class="project-card large">
+                    <div class="project-info">
+                        <span class="project-category">Full-Stack Saas</span>
+                        <h3>Digital Restaurant Ecosystem</h3>
+                        <p>A comprehensive solution for managing digital restaurant operations, including online
+                            ordering, inventory management, and customer engagement.</p>
+                        <div class="project-tech">
+                            <span>Next.js</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project2 (Small Card) -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <span class="project-category">Web Application</span>
+                        <h3>Personal Portfolio</h3>
+                        <p>A sleek and modern portfolio website showcasing my projects, skills, and experience as a
+                            Full-Stack Developer.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project3 (Small Card) -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <span class="project-category">Web Application</span>
+                        <h3>Task Management App</h3>
+                        <p>A user-friendly task management application that helps teams organize and prioritize their   work effectively.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Let&apos;s Collaborate</h2>
+            <div class="contact-container">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main> 
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Akrem M. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
